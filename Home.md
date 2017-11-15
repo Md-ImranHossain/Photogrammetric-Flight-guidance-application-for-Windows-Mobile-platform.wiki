@@ -48,7 +48,7 @@ Pressing the “Enter” button will add all the line parameter in to the text f
 
 ![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture3.PNG)
 
-## 3.2	Flight data preview interface
+## 3.2 Flight data preview interface
 
 This interface is designed to view all flight input data at a glance for checking. As mentioned earlier the user can escape this phase and can go directly to the guidance interface. But it is always better to check the input data before fly to avoid any inconvenience later on.  Once the ‘Preview inputs’ button in the flight data input interface is clicked a new windows form would be open with all the input data (fig. 5). While checking, if any wrong input has been found, the user can go back to the input interface by simply clicking the main menu option “edit data”. Otherwise, if all the data are correct then the user chose the final guidance interface by clicking the main menu option “Show guidance”. 
 
@@ -58,43 +58,30 @@ In case of wrong entry, pressing Edit data option will enable the input interfac
 
 ![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture5.PNG)
 
-3.3	Guidance interface
+## 3.3 Guidance interface
 
 The guidance interface is the main interface that helps the pilot to keep gyrocopters position in to the flight lines by showing graphical and textual direction. This graphical interface could be divided in to three main sections or parts. The sections are described below in terms of functionality and principles behind.
 
-Main menu items: There are five menu items in the guidance GUI with specific functionalities. The user have to first press the “Display Scale” menu to show the scales in the graph of “Horizontal and vertical displacement” section. The scale would be drawn according to the “Max horz distance” and “Max vert distance” defined in the flight data input interface (fig 7 A). Once the scale drawing is done, the application is now ready to start making connection to the MTi-G device. The user has to press the “start” menu in the main menu items in this regards. Pressing the start menu would result drawing green lines representing the max horz tolerance and max vertical tolerance defined in the flight data input interface(fig 7 A). Thereafter, the gyrocopter’s real time position (in terms of horizontal and vertical distance from the planned flight line) would be shown in the graph by green dots. 
+### Main menu items: 
+There are five menu items in the guidance GUI with specific functionalities. The user have to first press the “Display Scale” menu to show the scales in the graph of “Horizontal and vertical displacement” section. The scale would be drawn according to the “Max horz distance” and “Max vert distance” defined in the flight data input interface (fig 7 A). Once the scale drawing is done, the application is now ready to start making connection to the MTi-G device. The user has to press the “start” menu in the main menu items in this regards. Pressing the start menu would result drawing green lines representing the max horz tolerance and max vertical tolerance defined in the flight data input interface(fig 7 A). Thereafter, the gyrocopter’s real time position (in terms of horizontal and vertical distance from the planned flight line) would be shown in the graph by green dots. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture6.PNG)
 
 In addition the textual direction under the “horizontal and vertical displacement” section would be activated (fig 7 B) and real time angular displacement (Omega, Phi and Kappa) would be measured and shown in the “Angular displacement” section (fig 7 C).  Pressing the “Stop” button would stop the connection with the MTi-G device and therefore would not calculate the position and angles any more. 
 
 The “Go to” menu consists of two sub menus. “Go to” menu has been provided to switch between graphical user interfaces. The user can go to the flight data input interface and preview interface by clicking the respective submenu option under the “Go to” main menu option. The very common exit menu has been provided to exit form application.
 
-Horizontal and vertical displacement section: Main purpose of this section of the interface is to visualize the three dimensional position of the gyrocopter with reference to the planned flight line. There are two parts of this section: the graphical part (fig. 7A) and the textual direction part (fig. 7B). 
+### Horizontal and vertical displacement section: 
+Main purpose of this section of the interface is to visualize the three dimensional position of the gyrocopter with reference to the planned flight line. There are two parts of this section: the graphical part (fig. 7A) and the textual direction part (fig. 7B). 
 
 The graphical part consists of a circle with cross hair and scale in both vertical and horizontal direction. The horizontal line of the cross hair represents the horizontal distance between the gyrocopter and flight line and the vertical line represents the vertical distance instead. The cross hair lines are scaled according to the max horz and vert distance defined in the data input interface. Two vertical green lines in the horizontal cross hair represent the maximum horizontal tolerance defined in the data input interface. Two horizontal green lines in the vertical cross hair represent the maximum vertical tolerance defined in the data input interface. The pilot should keep the gyrocopter in between those green lines for error free imaging. A green dot in the horizontal cross hair represents the position of gyrocopter in terms of horizontal distance from the planned flight line. A green dot in the vertical cross hair represents the position of gyrocopter in terms of vertical (height) distance from the planned flight line. Positive distance in the horizontal lines means the position of gyrocopter is in the left hand side of the flight line and negative distance means vice versa. On the other hand positive distance in vertical cross hair means the position of gyrocopter above the planned flight height and negative means below the planned flight height. Therefore, the intersection point of the cross hair is the desired position of the gyrocopter at any given time in reference to a particular flight line.
 
 The pilot has to visually measure the distance of the green (gyrocopter position) dot from the flight line (cross hair) through respective scales. Sometimes it might be difficult for the pilot to interpret that distance visually. Therefore, a textual direction part (fig. 7B) has been developed to provide an instant guidance to the pilot. The textual direction part will show how many meters the pilot should move the gyrocopter left/right and up/down to get in the actual planned flight line. Sometimes, the horizontal and vertical distance of the gyrocopter may not be according to the desired flight line. For example, the pilot may want to go through flight line no. 3 to take images. But, if by mistake the gyrocopter is close to the line no 4 then the graph and textual direction will show the gyrocopter position in reference to the line no 4 mean how far it is from the line no.4. To overcome this problem, in the textual direction section, a variable would show the flight line no. to which the horizontal and vertical distance is calculated at that particular time. 
-Angular displacement section: The angular displacement section of in the guidance interface has been developed to visualize the three important angles (roll, pitch and yaw) of the gyrocopter (fig. 7B). For better imaging the platform (gyrocopter in this case) should be horizontal in reference to the ground. The angular displacement section would show whether the gyrocopter is horizontal or not by showing the angles roll and pitch in a +90° to -90° wheel. In addition the pilot can also see the yaw angle in a +180° to -180° wheel.
 
-4.	Conclusion
+### Angular displacement section: 
+The angular displacement section of in the guidance interface has been developed to visualize the three important angles (roll, pitch and yaw) of the gyrocopter (fig. 7B). For better imaging the platform (gyrocopter in this case) should be horizontal in reference to the ground. The angular displacement section would show whether the gyrocopter is horizontal or not by showing the angles roll and pitch in a +90° to -90° wheel. In addition the pilot can also see the yaw angle in a +180° to -180° wheel.
+
+# 4.Conclusion
 
 This application is a little initiative for guiding the pilot in the time of gyrocopter based aerial imaging. The flight guidance application has been developed solely for the Xsens MTi-G device. Therefore, this application with other GPS-IMU device may not work properly. But there are always opportunities to change a little portion of .NET code of the application to make other device connected and worked. In fact, the initial idea was to develop the application for windows mobile as the space in the cockpit of the gyrocopter is very limited for a bigger device like windows tablet PC. But it was not possible to connect the MTi-G device with the COM-object API namely xsensCMT.dll provided by the Xsens vendor in windows mobile platform. The connection in windows mobile platform could be made using the low level communication mentioned in the software development guide of Xsens MTi-G. But due to the lack of time that attempt could not be carried out. Therefore, preparing the application for windows mobile platform might be the future development of the application.
 
