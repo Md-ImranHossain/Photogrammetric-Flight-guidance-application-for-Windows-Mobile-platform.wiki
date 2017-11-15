@@ -46,6 +46,8 @@ There are mainly two options offered here: inserting the flight line data and ed
 
 Pressing the “Enter” button will add all the line parameter in to the text file as a text line (fig. 4) and make the text boxes ready for the next entry of flight line. However, a message box will appear to confirm the entry. In addition, the items of line no combo box under editing line option would be updated with the line no of start inserting option. Once the user enters all flight lines, the user can preview all the inputs or go directly to the guidance interface of the application through the main menu options (fig. 1). However, it is recommended that the user go to the preview first and check all the inputs and then go to the guidance interface. 
 
+![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture3.PNG)
+
 ## 3.2	Flight data preview interface
 
 This interface is designed to view all flight input data at a glance for checking. As mentioned earlier the user can escape this phase and can go directly to the guidance interface. But it is always better to check the input data before fly to avoid any inconvenience later on.  Once the ‘Preview inputs’ button in the flight data input interface is clicked a new windows form would be open with all the input data (fig. 5). While checking, if any wrong input has been found, the user can go back to the input interface by simply clicking the main menu option “edit data”. Otherwise, if all the data are correct then the user chose the final guidance interface by clicking the main menu option “Show guidance”. 
