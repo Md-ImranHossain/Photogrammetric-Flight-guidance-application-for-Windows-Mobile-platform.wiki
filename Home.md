@@ -56,6 +56,7 @@ This interface is designed to view all flight input data at a glance for checkin
 
 In case of wrong entry, pressing Edit data option will enable the input interface again. Here, the user simply can change any initial setting parameter or flight line parameter (fig. 6). To change any flight line parameter, the user must press the “Edit line” button. Once the “Edit line” button is pressed the options for editing lines would be enabled. In the drop down arrow beside the Line no., the no. of line in which editing or correction would be carried out should be select first. With the selection of line no, the associate entered latitude and longitude of start and end point would be loaded in the respective textbox beneath. Thereafter, the user can change or correct any values in the text boxes and press the “Update” button to update the data for that particular line. At this point, after changing all the input errors, the user can again go to the data preview interface for further checking or directly to the guidance interface.
 
+![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture5.PNG)
 
 3.3	Guidance interface
 
