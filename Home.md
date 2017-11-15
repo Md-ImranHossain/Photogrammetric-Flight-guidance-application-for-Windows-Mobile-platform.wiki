@@ -25,11 +25,10 @@ as soon as the user inserts two parameters: map scale and focal length, flight h
 
 Average Ground Height = (Map Sclae * Focal Length) / 100
 
-
-
 ### Average ground height: 
 Average ground height is the average height of ground from the mean sea level. The user has to insert this parameter for any specific area of operation. This parameter must be in meter.
 
+![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture.PNG)
 ### Planned average flight height: 
 This parameter in meter is just the summation of flight height above ground and average ground height. This parameter would be automatically calculated after inserting the average ground height. However, this parameter is an important one as because the positional height difference would be calculated later on based on this parameter.
 
