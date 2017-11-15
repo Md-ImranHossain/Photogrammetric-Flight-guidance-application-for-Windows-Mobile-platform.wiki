@@ -42,32 +42,11 @@ The intersection point of the cross hair (fig. 2) is the desired location of the
 ### Inserting flight line parameters: 
 There are mainly two options offered here: inserting the flight line data and editing flight line data. We will discuss firstly the insert option. The edit option would be discussed later. As you can see in the figure 1 that unlike ‘start inserting’ button, all other input box are disabled. Therefore the user can make enabled of the input boxes by clicking the button ‘start inserting’. The user must insert all the flight line in terms of start and end coordinate of lines. To insert the flight line parameter, the start inserting button must press first. With pressing the button a text file namely “FlightLineInfo” would be created in the C: drive for storing all the flight line parameter. Thereafter, for each flight line, the user must input a line no, latitude and longitude of start point and end points. The latitude and longitude must be in decimal degree format. The options for inserting those data are offered under the heading “Start and End points of flight lines (Degree). To decide whether the gyrocopter position is on the left hand side or right hand side of the flight line, it is very important to insert the start and end point of line very carefully. Start and end pint must be given according to flight direction Figure 3 illustrates the correct way of inserting start and end point of each flight line. If flight direction for line no 1 is A to B and for line no 2 is D to C then while inserting the start and end point of line 2, the flight direction must be considered. In this case, start and end point for line 2 would be D and C respectively. Start point as C and end point as D would be a wrong entry.
 
-
-
-
-
-
-
-
-
-                    Correct way                                                                Wrong way
-Line No.	Start Point	End point		Line No.	Start Point	End point
-1	A	B		1	A	B
-2	D	C		2	C	D
-3	E	F		3	F	E
-
-
+![](https://github.com/Md-ImranHossain/Photogrammetric-Flight-guidance-application-for-Windows-Mobile-platform/blob/master/Pics/Capture2.PNG)
 
 Pressing the “Enter” button will add all the line parameter in to the text file as a text line (fig. 4) and make the text boxes ready for the next entry of flight line. However, a message box will appear to confirm the entry. In addition, the items of line no combo box under editing line option would be updated with the line no of start inserting option. Once the user enters all flight lines, the user can preview all the inputs or go directly to the guidance interface of the application through the main menu options (fig. 1). However, it is recommended that the user go to the preview first and check all the inputs and then go to the guidance interface. 
 
-
-
-
-
-
-Figure 4: Flight input data stored in a text file in C: drive
-
-3.2	Flight data preview interface
+## 3.2	Flight data preview interface
 
 This interface is designed to view all flight input data at a glance for checking. As mentioned earlier the user can escape this phase and can go directly to the guidance interface. But it is always better to check the input data before fly to avoid any inconvenience later on.  Once the ‘Preview inputs’ button in the flight data input interface is clicked a new windows form would be open with all the input data (fig. 5). While checking, if any wrong input has been found, the user can go back to the input interface by simply clicking the main menu option “edit data”. Otherwise, if all the data are correct then the user chose the final guidance interface by clicking the main menu option “Show guidance”. 
 
